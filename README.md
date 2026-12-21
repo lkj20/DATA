@@ -36,7 +36,7 @@ prices <- read.csv("https://raw.githubusercontent.com/lkj20/DATA/main/data/price
 
 ## How to cite
 
-Luyombya, K. J. (2026). *Uganda Coffee Database: prices, production and exports, 1961-2025* (Version 1.0.0) [Data set]. Zenodo. <https://doi.org/10.5281/zenodo.25495999>
+Luyombya, K. J. (2026). *Uganda Coffee Database: prices, production and exports, 1961-2025* (Version 1.0.0) [Data set]. Zenodo. <https://doi.org/10.5281/zenodo.25496000>
 
 See also `CITATION.cff` or use the **Cite this repository** button on GitHub.
 
