@@ -1,0 +1,13 @@
+file,variable,description,unit,missing_values
+prices_1992_2025.csv,year,Calendar year,year,none
+prices_1992_2025.csv,robusta_kiboko_ugx_kg,Average Robusta Kiboko price,UGX per kg,none
+prices_1992_2025.csv,robusta_faq_ugx_kg,Average Robusta FAQ price,UGX per kg,none
+prices_1992_2025.csv,arabica_parchment_ugx_kg,Average Arabica Parchment price,UGX per kg,none
+prices_deliveries_1967_1991.csv,year,Calendar year,year,none
+prices_deliveries_1967_1991.csv,deliveries_t,Coffee deliveries to the Coffee Marketing Board (sum),tonnes,none
+prices_deliveries_1967_1991.csv,producer_price_new_ugx_kg,Average producer price in new Uganda shillings,new UGX per kg (post-1987 currency reform),none
+production_1961_2024.csv,year,Calendar year,year,none
+production_1961_2024.csv,production_t,Coffee production,tonnes,none
+exports_1961_2025.csv,year,Calendar year,year,none
+exports_1961_2025.csv,export_quantity_t,Coffee export quantity,tonnes,NA = not available
+exports_1961_2025.csv,export_value_usd_thousand,Coffee export value,thousand USD,NA = not available
