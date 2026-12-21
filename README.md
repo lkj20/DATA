@@ -5,7 +5,7 @@ Annual data on Uganda's coffee prices, deliveries, production and exports, 1961-
 ## Files
 
 | File | Years | Variables |
-|----|----|----|
+|------------------------|------------------------|------------------------|
 | `data/prices_1992_2025.csv` | 1992-2025 | Robusta Kiboko, Robusta FAQ and Arabica Parchment prices (UGX/kg) |
 | `data/prices_deliveries_1967_1991.csv` | 1967-1991 | Coffee deliveries (t), producer price (new UGX/kg) |
 | `data/production_1961_2024.csv` | 1961-2024 | Production (t) |
@@ -29,16 +29,14 @@ The data holders permit redistribution of these data.
 ## Load the data in R
 
 ``` r
-prices <- read.csv("https://raw.githubusercontent.com/joshua_kelvin/data/main/data/prices_1992_2025.csv")
+prices <- read.csv("https://raw.githubusercontent.com/lkj20/DATA/main/data/prices_1992_2025.csv")
 ```
 
 ## How to cite
 
-See `CITATION.cff` or use the **Cite this repository** button on GitHub. After the first release, add the Zenodo DOI badge here:
+Luyombya, K. J. (2026). *Uganda Coffee Database: prices, production and exports, 1961-2025* (Version 1.0.0) [Data set]. GitHub. <https://github.com/lkj20/DATA>
 
-```         
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
-```
+See also `CITATION.cff` or use the **Cite this repository** button on GitHub.
 
 ## License
 

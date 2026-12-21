@@ -3,11 +3,17 @@ message: "If you use this dataset, please cite it as below."
 title: "Uganda Coffee Database: prices, production and exports, 1961-2025"
 type: dataset
 authors:
-  - family-names: "LUYOMBYA"
-    given-names: "KELVIN JOSHUA"
+  - family-names: "Luyombya"
+    given-names: "Kelvin Joshua"
     orcid: "https://orcid.org/0009-0008-4890-8911"
 version: "1.0.0"
 date-released: 2026-12-21
 license: CC-BY-4.0
-repository-code: https://github.com/joshua_kelvin/data
+repository-code: "https://github.com/lkj20/DATA"
+keywords:
+  - coffee
+  - Uganda
+  - agricultural prices
+  - exports
 abstract: "Annual data on Uganda coffee prices, deliveries, production and exports, compiled from UCDA, the Coffee Marketing Board and other sources."
+
